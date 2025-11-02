@@ -2,7 +2,7 @@
 version: '3.8'
 
 services:
-  group5_web:
+  group1_web:
     build: .
     ports:
       - "8080:80"
@@ -16,14 +16,14 @@ services:
     environment:
       MYSQL_ROOT_PASSWORD: rootpassword
       MYSQL_DATABASE: group1_shareride_db
-      MYSQL_USER: group1_user
+      MYSQL_USER: root
       MYSQL_PASSWORD: group1_password
     ports:
       - "3306:3306"
     volumes:
       - db_data:/var/lib/mysql
 
-  group5_phpmyadmin:
+  group1_phpmyadmin:
     image: phpmyadmin/phpmyadmin
     environment:
       PMA_HOST: group1_db
